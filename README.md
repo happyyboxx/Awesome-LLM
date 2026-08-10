@@ -7,6 +7,7 @@
 
 ## Trending LLM Projects
 
+- [free-llm-atlas](https://github.com/happyyboxx/free-llm-atlas) - Daily auto-probed free LLM atlas (46 providers, structured JSON, gateway configs, 17 no-card)
 - [TinyZero](https://github.com/Jiayi-Pan/TinyZero) - Clean, minimal, accessible reproduction of DeepSeek R1-Zero
 - [open-r1](https://github.com/huggingface/open-r1) - Fully open reproduction of DeepSeek-R1
 - [DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) - First-generation reasoning models from DeepSeek.
